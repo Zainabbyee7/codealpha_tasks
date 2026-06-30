@@ -1,0 +1,10 @@
+EDA QUESTIONS
+
+1. What is average salary by department?
+2. Which department has highest turnover?
+3. Does experience increase salary?
+4. Is there a gender pay gap?
+5. Which city has most employees?
+6. Does training improve performance?
+7. Are there salary outliers?
+8. What is age distribution?

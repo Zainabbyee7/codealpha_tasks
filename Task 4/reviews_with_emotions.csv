@@ -1,0 +1,1501 @@
+review_id,product_category,review_text,rating,true_label,predicted_sentiment,sentiment_score,emotions
+1,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+2,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+3,Clothing,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+4,Clothing,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+5,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+6,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+7,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+8,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+9,Books,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+10,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+11,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+12,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+13,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+14,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+15,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+16,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+17,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+18,Home & Kitchen,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+19,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+20,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+21,Books,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+22,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+23,Home & Kitchen,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+24,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+25,Books,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+26,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+27,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+28,Books,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+29,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+30,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+31,Books,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+32,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+33,Clothing,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+34,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+35,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+36,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+37,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+38,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+39,Beauty,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+40,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+41,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+42,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+43,Books,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+44,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+45,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+46,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+47,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+48,Home & Kitchen,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+49,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+50,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+51,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+52,Home & Kitchen,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+53,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+54,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+55,Electronics,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+56,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+57,Clothing,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+58,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+59,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+60,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+61,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+62,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+63,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+64,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+65,Books,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+66,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+67,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+68,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+69,Electronics,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+70,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+71,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+72,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+73,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+74,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+75,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+76,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+77,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+78,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+79,Beauty,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+80,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+81,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+82,Sports,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+83,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+84,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+85,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+86,Beauty,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+87,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+88,Electronics,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+89,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+90,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+91,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+92,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+93,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+94,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+95,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+96,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+97,Electronics,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+98,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+99,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+100,Electronics,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+101,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+102,Electronics,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+103,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+104,Beauty,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+105,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+106,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+107,Sports,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+108,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+109,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+110,Sports,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+111,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+112,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+113,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+114,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+115,Electronics,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+116,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+117,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+118,Electronics,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+119,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+120,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+121,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+122,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+123,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+124,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+125,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+126,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+127,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+128,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+129,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+130,Clothing,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+131,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+132,Electronics,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+133,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+134,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+135,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+136,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+137,Electronics,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+138,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+139,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+140,Home & Kitchen,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+141,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+142,Home & Kitchen,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+143,Beauty,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+144,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+145,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+146,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+147,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+148,Beauty,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+149,Clothing,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+150,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+151,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+152,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+153,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+154,Sports,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+155,Clothing,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+156,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+157,Home & Kitchen,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+158,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+159,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+160,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+161,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+162,Books,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+163,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+164,Books,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+165,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+166,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+167,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+168,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+169,Books,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+170,Beauty,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+171,Electronics,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+172,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+173,Electronics,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+174,Home & Kitchen,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+175,Clothing,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+176,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+177,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+178,Electronics,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+179,Home & Kitchen,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+180,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+181,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+182,Electronics,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+183,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+184,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+185,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+186,Beauty,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+187,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+188,Beauty,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+189,Beauty,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+190,Clothing,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+191,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+192,Home & Kitchen,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+193,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+194,Books,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+195,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+196,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+197,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+198,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+199,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+200,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+201,Electronics,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+202,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+203,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+204,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+205,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+206,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+207,Sports,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+208,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+209,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+210,Electronics,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+211,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+212,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+213,Books,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+214,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+215,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+216,Electronics,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+217,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+218,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+219,Electronics,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+220,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+221,Home & Kitchen,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+222,Electronics,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+223,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+224,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+225,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+226,Sports,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+227,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+228,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+229,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+230,Home & Kitchen,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+231,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+232,Beauty,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+233,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+234,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+235,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+236,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+237,Electronics,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+238,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+239,Books,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+240,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+241,Clothing,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+242,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+243,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+244,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+245,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+246,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+247,Electronics,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+248,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+249,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+250,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+251,Electronics,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+252,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+253,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+254,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+255,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+256,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+257,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+258,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+259,Books,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+260,Clothing,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+261,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+262,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+263,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+264,Sports,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+265,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+266,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+267,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+268,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+269,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+270,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+271,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+272,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+273,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+274,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+275,Sports,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+276,Home & Kitchen,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+277,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+278,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+279,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+280,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+281,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+282,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+283,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+284,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+285,Sports,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+286,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+287,Beauty,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+288,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+289,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+290,Home & Kitchen,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+291,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+292,Electronics,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+293,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+294,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+295,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+296,Books,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+297,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+298,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+299,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+300,Clothing,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+301,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+302,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+303,Sports,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+304,Clothing,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+305,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+306,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+307,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+308,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+309,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+310,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+311,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+312,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+313,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+314,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+315,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+316,Electronics,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+317,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+318,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+319,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+320,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+321,Clothing,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+322,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+323,Electronics,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+324,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+325,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+326,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+327,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+328,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+329,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+330,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+331,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+332,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+333,Books,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+334,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+335,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+336,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+337,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+338,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+339,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+340,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+341,Books,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+342,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+343,Sports,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+344,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+345,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+346,Electronics,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+347,Electronics,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+348,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+349,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+350,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+351,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+352,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+353,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+354,Beauty,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+355,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+356,Electronics,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+357,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+358,Beauty,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+359,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+360,Home & Kitchen,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+361,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+362,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+363,Electronics,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+364,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+365,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+366,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+367,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+368,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+369,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+370,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+371,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+372,Home & Kitchen,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+373,Beauty,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+374,Books,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+375,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+376,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+377,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+378,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+379,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+380,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+381,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+382,Books,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+383,Books,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+384,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+385,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+386,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+387,Sports,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+388,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+389,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+390,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+391,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+392,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+393,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+394,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+395,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+396,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+397,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+398,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+399,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+400,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+401,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+402,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+403,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+404,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+405,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+406,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+407,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+408,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+409,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+410,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+411,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+412,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+413,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+414,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+415,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+416,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+417,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+418,Electronics,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+419,Electronics,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+420,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+421,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+422,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+423,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+424,Books,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+425,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+426,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+427,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+428,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+429,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+430,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+431,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+432,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+433,Beauty,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+434,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+435,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+436,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+437,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+438,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+439,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+440,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+441,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+442,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+443,Clothing,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+444,Books,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+445,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+446,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+447,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+448,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+449,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+450,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+451,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+452,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+453,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+454,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+455,Beauty,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+456,Sports,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+457,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+458,Beauty,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+459,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+460,Electronics,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+461,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+462,Clothing,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+463,Home & Kitchen,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+464,Beauty,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+465,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+466,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+467,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+468,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+469,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+470,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+471,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+472,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+473,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+474,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+475,Home & Kitchen,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+476,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+477,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+478,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+479,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+480,Electronics,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+481,Clothing,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+482,Beauty,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+483,Sports,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+484,Clothing,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+485,Electronics,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+486,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+487,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+488,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+489,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+490,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+491,Beauty,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+492,Beauty,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+493,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+494,Electronics,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+495,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+496,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+497,Beauty,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+498,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+499,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+500,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+501,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+502,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+503,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+504,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+505,Books,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+506,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+507,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+508,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+509,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+510,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+511,Books,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+512,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+513,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+514,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+515,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+516,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+517,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+518,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+519,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+520,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+521,Home & Kitchen,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+522,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+523,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+524,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+525,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+526,Electronics,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+527,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+528,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+529,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+530,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+531,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+532,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+533,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+534,Books,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+535,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+536,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+537,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+538,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+539,Books,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+540,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+541,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+542,Electronics,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+543,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+544,Electronics,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+545,Books,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+546,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+547,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+548,Electronics,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+549,Electronics,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+550,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+551,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+552,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+553,Beauty,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+554,Books,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+555,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+556,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+557,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+558,Sports,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+559,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+560,Beauty,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+561,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+562,Clothing,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+563,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+564,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+565,Electronics,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+566,Home & Kitchen,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+567,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+568,Sports,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+569,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+570,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+571,Sports,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+572,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+573,Clothing,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+574,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+575,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+576,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+577,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+578,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+579,Beauty,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+580,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+581,Beauty,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+582,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+583,Books,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+584,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+585,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+586,Clothing,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+587,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+588,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+589,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+590,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+591,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+592,Beauty,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+593,Sports,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+594,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+595,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+596,Sports,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+597,Books,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+598,Electronics,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+599,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+600,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+601,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+602,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+603,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+604,Beauty,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+605,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+606,Clothing,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+607,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+608,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+609,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+610,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+611,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+612,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+613,Clothing,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+614,Clothing,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+615,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+616,Home & Kitchen,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+617,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+618,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+619,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+620,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+621,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+622,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+623,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+624,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+625,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+626,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+627,Beauty,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+628,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+629,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+630,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+631,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+632,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+633,Books,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+634,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+635,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+636,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+637,Electronics,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+638,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+639,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+640,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+641,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+642,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+643,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+644,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+645,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+646,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+647,Home & Kitchen,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+648,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+649,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+650,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+651,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+652,Books,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+653,Home & Kitchen,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+654,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+655,Clothing,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+656,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+657,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+658,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+659,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+660,Beauty,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+661,Home & Kitchen,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+662,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+663,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+664,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+665,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+666,Electronics,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+667,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+668,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+669,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+670,Sports,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+671,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+672,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+673,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+674,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+675,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+676,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+677,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+678,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+679,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+680,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+681,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+682,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+683,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+684,Books,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+685,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+686,Electronics,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+687,Clothing,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+688,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+689,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+690,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+691,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+692,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+693,Books,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+694,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+695,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+696,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+697,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+698,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+699,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+700,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+701,Home & Kitchen,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+702,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+703,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+704,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+705,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+706,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+707,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+708,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+709,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+710,Clothing,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+711,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+712,Books,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+713,Electronics,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+714,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+715,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+716,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+717,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+718,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+719,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+720,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+721,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+722,Home & Kitchen,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+723,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+724,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+725,Electronics,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+726,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+727,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+728,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+729,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+730,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+731,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+732,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+733,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+734,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+735,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+736,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+737,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+738,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+739,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+740,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+741,Beauty,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+742,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+743,Home & Kitchen,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+744,Electronics,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+745,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+746,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+747,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+748,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+749,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+750,Electronics,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+751,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+752,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+753,Electronics,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+754,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+755,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+756,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+757,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+758,Clothing,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+759,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+760,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+761,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+762,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+763,Clothing,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+764,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+765,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+766,Home & Kitchen,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+767,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+768,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+769,Home & Kitchen,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+770,Clothing,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+771,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+772,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+773,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+774,Beauty,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+775,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+776,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+777,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+778,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+779,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+780,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+781,Books,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+782,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+783,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+784,Sports,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+785,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+786,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+787,Home & Kitchen,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+788,Clothing,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+789,Electronics,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+790,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+791,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+792,Clothing,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+793,Home & Kitchen,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+794,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+795,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+796,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+797,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+798,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+799,Sports,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+800,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+801,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+802,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+803,Electronics,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+804,Books,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+805,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+806,Electronics,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+807,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+808,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+809,Clothing,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+810,Books,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+811,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+812,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+813,Books,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+814,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+815,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+816,Home & Kitchen,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+817,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+818,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+819,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+820,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+821,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+822,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+823,Electronics,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+824,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+825,Sports,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+826,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+827,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+828,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+829,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+830,Beauty,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+831,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+832,Beauty,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+833,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+834,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+835,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+836,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+837,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+838,Home & Kitchen,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+839,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+840,Clothing,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+841,Beauty,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+842,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+843,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+844,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+845,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+846,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+847,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+848,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+849,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+850,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+851,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+852,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+853,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+854,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+855,Home & Kitchen,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+856,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+857,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+858,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+859,Sports,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+860,Books,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+861,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+862,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+863,Clothing,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+864,Books,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+865,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+866,Books,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+867,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+868,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+869,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+870,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+871,Sports,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+872,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+873,Electronics,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+874,Clothing,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+875,Clothing,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+876,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+877,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+878,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+879,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+880,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+881,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+882,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+883,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+884,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+885,Clothing,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+886,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+887,Beauty,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+888,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+889,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+890,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+891,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+892,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+893,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+894,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+895,Beauty,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+896,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+897,Beauty,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+898,Home & Kitchen,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+899,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+900,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+901,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+902,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+903,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+904,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+905,Clothing,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+906,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+907,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+908,Books,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+909,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+910,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+911,Electronics,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+912,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+913,Electronics,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+914,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+915,Clothing,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+916,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+917,Sports,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+918,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+919,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+920,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+921,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+922,Books,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+923,Clothing,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+924,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+925,Clothing,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+926,Electronics,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+927,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+928,Sports,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+929,Books,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+930,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+931,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+932,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+933,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+934,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+935,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+936,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+937,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+938,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+939,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+940,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+941,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+942,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+943,Books,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+944,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+945,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+946,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+947,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+948,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+949,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+950,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+951,Electronics,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+952,Beauty,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+953,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+954,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+955,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+956,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+957,Electronics,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+958,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+959,Beauty,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+960,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+961,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+962,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+963,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+964,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+965,Sports,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+966,Books,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+967,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+968,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+969,Electronics,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+970,Home & Kitchen,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+971,Books,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+972,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+973,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+974,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+975,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+976,Clothing,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+977,Electronics,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+978,Electronics,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+979,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+980,Beauty,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+981,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+982,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+983,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+984,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+985,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+986,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+987,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+988,Sports,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+989,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+990,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+991,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+992,Sports,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+993,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+994,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+995,Home & Kitchen,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+996,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+997,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+998,Beauty,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+999,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1000,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1001,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1002,Home & Kitchen,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1003,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1004,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1005,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1006,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1007,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1008,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1009,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1010,Sports,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1011,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1012,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1013,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1014,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1015,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1016,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1017,Beauty,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1018,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1019,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1020,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1021,Clothing,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1022,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1023,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1024,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1025,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1026,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1027,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1028,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1029,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1030,Home & Kitchen,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1031,Beauty,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1032,Sports,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1033,Electronics,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1034,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1035,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1036,Beauty,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1037,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1038,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1039,Sports,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1040,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1041,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+1042,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1043,Clothing,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1044,Electronics,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1045,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1046,Books,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1047,Clothing,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1048,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1049,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1050,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1051,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1052,Beauty,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1053,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1054,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1055,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1056,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1057,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1058,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1059,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1060,Clothing,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1061,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1062,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1063,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1064,Home & Kitchen,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1065,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1066,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1067,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1068,Clothing,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1069,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1070,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1071,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1072,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1073,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1074,Sports,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1075,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1076,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1077,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1078,Electronics,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1079,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1080,Beauty,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1081,Electronics,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1082,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1083,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1084,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1085,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1086,Home & Kitchen,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1087,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1088,Electronics,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1089,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1090,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1091,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1092,Books,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1093,Sports,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1094,Beauty,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1095,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1096,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1097,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1098,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1099,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1100,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1101,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1102,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1103,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1104,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1105,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1106,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1107,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1108,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1109,Sports,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1110,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1111,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1112,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1113,Books,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1114,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1115,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1116,Books,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1117,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1118,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1119,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1120,Beauty,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1121,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1122,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1123,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1124,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1125,Home & Kitchen,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+1126,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1127,Electronics,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1128,Clothing,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1129,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1130,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1131,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1132,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1133,Clothing,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1134,Books,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1135,Clothing,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1136,Sports,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1137,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1138,Clothing,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1139,Home & Kitchen,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1140,Clothing,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1141,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1142,Books,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1143,Sports,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1144,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1145,Books,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1146,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1147,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1148,Electronics,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1149,Beauty,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1150,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1151,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1152,Home & Kitchen,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1153,Electronics,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1154,Electronics,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1155,Books,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1156,Home & Kitchen,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1157,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1158,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1159,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1160,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1161,Clothing,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1162,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1163,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1164,Sports,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1165,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1166,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1167,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1168,Electronics,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1169,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1170,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1171,Sports,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1172,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1173,Beauty,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1174,Sports,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1175,Beauty,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1176,Sports,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1177,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1178,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1179,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1180,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1181,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1182,Electronics,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1183,Home & Kitchen,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1184,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1185,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1186,Beauty,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1187,Books,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1188,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1189,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1190,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1191,Home & Kitchen,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1192,Clothing,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+1193,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1194,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1195,Clothing,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1196,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1197,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1198,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1199,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1200,Beauty,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1201,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1202,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1203,Beauty,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1204,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1205,Clothing,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1206,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1207,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1208,Sports,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1209,Books,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1210,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1211,Electronics,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1212,Beauty,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1213,Clothing,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1214,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1215,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1216,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1217,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1218,Beauty,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1219,Clothing,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1220,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1221,Beauty,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1222,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1223,Electronics,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1224,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1225,Electronics,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1226,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1227,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1228,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1229,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1230,Electronics,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1231,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1232,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1233,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1234,Clothing,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1235,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1236,Books,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1237,Books,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1238,Electronics,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+1239,Books,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1240,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1241,Books,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1242,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1243,Clothing,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1244,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1245,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1246,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1247,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1248,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1249,Clothing,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1250,Home & Kitchen,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1251,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1252,Electronics,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1253,Sports,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1254,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1255,Beauty,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1256,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1257,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1258,Sports,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1259,Electronics,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1260,Beauty,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1261,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1262,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1263,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1264,Beauty,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1265,Electronics,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1266,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1267,Electronics,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1268,Books,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1269,Home & Kitchen,"Very disappointed, quality is much worse than expected.",2,negative,negative,-0.7574,"['sadness', 'trust']"
+1270,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1271,Home & Kitchen,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1272,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1273,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1274,Home & Kitchen,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1275,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1276,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1277,Clothing,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1278,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1279,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1280,Books,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1281,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1282,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1283,Clothing,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1284,Beauty,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1285,Beauty,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1286,Books,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1287,Home & Kitchen,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1288,Books,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1289,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1290,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1291,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1292,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1293,Electronics,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1294,Books,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1295,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1296,Books,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1297,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1298,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1299,Books,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1300,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1301,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1302,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1303,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1304,Books,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1305,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1306,Electronics,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1307,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1308,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1309,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1310,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1311,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1312,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1313,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1314,Clothing,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1315,Clothing,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1316,Books,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1317,Sports,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1318,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1319,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1320,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1321,Beauty,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1322,Books,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1323,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1324,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1325,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1326,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1327,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1328,Books,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1329,Sports,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1330,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1331,Home & Kitchen,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1332,Home & Kitchen,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1333,Books,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1334,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1335,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1336,Books,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1337,Books,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1338,Clothing,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1339,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1340,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1341,Electronics,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1342,Home & Kitchen,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1343,Books,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1344,Clothing,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1345,Home & Kitchen,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1346,Electronics,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1347,Electronics,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1348,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1349,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1350,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1351,Books,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1352,Electronics,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1353,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1354,Home & Kitchen,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1355,Beauty,"Worst purchase ever, asking for a refund immediately.",1,negative,negative,-0.6249,['anger']
+1356,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1357,Home & Kitchen,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1358,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1359,Books,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1360,Clothing,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1361,Electronics,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1362,Sports,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1363,Beauty,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1364,Beauty,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1365,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1366,Clothing,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1367,Books,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1368,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1369,Books,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1370,Beauty,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1371,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1372,Sports,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1373,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1374,Clothing,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1375,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1376,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1377,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1378,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1379,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1380,Sports,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1381,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1382,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1383,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1384,Home & Kitchen,Five stars! Fast delivery and excellent packaging too.,5,positive,positive,0.6114,['joy']
+1385,Home & Kitchen,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1386,Beauty,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1387,Beauty,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1388,Sports,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1389,Beauty,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1390,Electronics,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1391,Home & Kitchen,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1392,Electronics,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1393,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1394,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1395,Sports,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1396,Sports,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1397,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1398,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1399,Home & Kitchen,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1400,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1401,Home & Kitchen,"This made my life so much easier, totally worth it.",4,positive,positive,0.6453,['none']
+1402,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1403,Clothing,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1404,Sports,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1405,Books,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1406,Beauty,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1407,Beauty,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1408,Sports,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1409,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1410,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1411,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1412,Beauty,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1413,Sports,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1414,Home & Kitchen,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1415,Clothing,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1416,Electronics,"The product is okay, does what it says but nothing special.",3,neutral,negative,-0.3479,['sadness']
+1417,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1418,Home & Kitchen,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1419,Beauty,"Terrible product, broke after two days of use.",1,negative,negative,-0.7096,['anger']
+1420,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1421,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1422,Sports,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1423,Beauty,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1424,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1425,Home & Kitchen,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1426,Books,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1427,Clothing,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1428,Sports,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1429,Books,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1430,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1431,Clothing,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1432,Electronics,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1433,Home & Kitchen,"Poor quality materials, fell apart within a week.",1,negative,negative,-0.4767,"['sadness', 'trust']"
+1434,Clothing,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1435,Clothing,Excellent build quality and super easy to use.,5,positive,positive,0.8885,"['joy', 'trust']"
+1436,Electronics,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1437,Home & Kitchen,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1438,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1439,Sports,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1440,Clothing,Arrived damaged and the return process was a nightmare.,2,negative,negative,-0.4404,['none']
+1441,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1442,Beauty,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1443,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1444,Electronics,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1445,Sports,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1446,Electronics,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1447,Home & Kitchen,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1448,Clothing,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1449,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1450,Clothing,"Does not work as advertised, completely useless.",2,negative,negative,-0.4754,['sadness']
+1451,Electronics,"Poor quality materials, fell apart within a week.",2,negative,negative,-0.4767,"['sadness', 'trust']"
+1452,Sports,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1453,Home & Kitchen,Delivery took a while but the product itself is decent.,3,neutral,neutral,0.0,['none']
+1454,Sports,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1455,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1456,Electronics,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1457,Electronics,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1458,Sports,"Worst purchase ever, asking for a refund immediately.",2,negative,negative,-0.6249,['anger']
+1459,Sports,"Best purchase I've made this year, super happy with it.",4,positive,positive,0.9153,['joy']
+1460,Beauty,"Waste of money, do not recommend this at all.",1,negative,negative,-0.6007,"['sadness', 'trust']"
+1461,Sports,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1462,Electronics,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1463,Clothing,Absolutely love this product! Works perfectly and arrived fast.,4,positive,positive,0.8746,['joy']
+1464,Electronics,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1465,Clothing,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1466,Beauty,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1467,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1468,Electronics,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1469,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
+1470,Sports,"Not bad, not great, just an average product overall.",3,neutral,positive,0.6754,"['joy', 'sadness']"
+1471,Sports,Customer service was rude and unhelpful when I complained.,1,negative,negative,-0.6908,['anger']
+1472,Clothing,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1473,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1474,Beauty,Absolutely love this product! Works perfectly and arrived fast.,5,positive,positive,0.8746,['joy']
+1475,Sports,"This made my life so much easier, totally worth it.",5,positive,positive,0.6453,['none']
+1476,Sports,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1477,Home & Kitchen,"It works fine, no major issues but nothing impressive either.",3,neutral,negative,-0.5794,['sadness']
+1478,Sports,"Average quality, met my basic expectations.",3,neutral,neutral,0.0,['trust']
+1479,Beauty,"It's fine for the price, wouldn't call it amazing though.",3,neutral,negative,-0.312,"['joy', 'sadness']"
+1480,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1481,Electronics,"Reasonable product for everyday use, nothing extraordinary.",3,neutral,neutral,0.0,['sadness']
+1482,Clothing,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1483,Books,"Terrible product, broke after two days of use.",2,negative,negative,-0.7096,['anger']
+1484,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1485,Sports,Amazing customer service and the product is fantastic.,5,positive,positive,0.8126,['joy']
+1486,Books,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1487,Beauty,"Great quality for the price, highly recommend to everyone.",5,positive,positive,0.7841,"['joy', 'trust']"
+1488,Sports,"Does not work as advertised, completely useless.",1,negative,negative,-0.4754,['sadness']
+1489,Home & Kitchen,Excellent build quality and super easy to use.,4,positive,positive,0.8885,"['joy', 'trust']"
+1490,Clothing,Five stars! Fast delivery and excellent packaging too.,4,positive,positive,0.6114,['joy']
+1491,Beauty,Amazing customer service and the product is fantastic.,4,positive,positive,0.8126,['joy']
+1492,Beauty,"Exceeded my expectations, will definitely buy again.",4,positive,positive,0.4019,['none']
+1493,Clothing,"Best purchase I've made this year, super happy with it.",5,positive,positive,0.9153,['joy']
+1494,Beauty,"Exceeded my expectations, will definitely buy again.",5,positive,positive,0.4019,['none']
+1495,Home & Kitchen,Customer service was rude and unhelpful when I complained.,2,negative,negative,-0.6908,['anger']
+1496,Home & Kitchen,Arrived damaged and the return process was a nightmare.,1,negative,negative,-0.4404,['none']
+1497,Clothing,"Very disappointed, quality is much worse than expected.",1,negative,negative,-0.7574,"['sadness', 'trust']"
+1498,Books,"Waste of money, do not recommend this at all.",2,negative,negative,-0.6007,"['sadness', 'trust']"
+1499,Books,"Great quality for the price, highly recommend to everyone.",4,positive,positive,0.7841,"['joy', 'trust']"
+1500,Electronics,"Does the job, although I expected slightly better quality.",3,neutral,positive,0.3832,['trust']
